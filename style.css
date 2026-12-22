@@ -1,0 +1,282 @@
+:root {
+    --navy: #172B4D;
+    --teal: #168A83;
+    --ivory: #F7F5EF;
+    --amber: #E9A23B;
+    --text: #253044;
+    --white: #FFFFFF;
+    --border: #D8DEE8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+nav {
+    background: var(--teal);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 13px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: var(--navy);
+}
+
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 18px;
+}
+
+.section {
+    background: var(--white);
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    scroll-margin-top: 75px;
+}
+
+.section h2 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.section h3 {
+    color: var(--teal);
+    margin: 20px 0 10px;
+}
+
+button {
+    background: var(--teal);
+    color: var(--white);
+    border: none;
+    padding: 10px 17px;
+    margin: 8px 5px 8px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: var(--navy);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--amber);
+    outline-offset: 2px;
+}
+
+button.secondary {
+    background: #697586;
+}
+
+input,
+select {
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin: 8px 5px 8px 0;
+    max-width: 100%;
+    font-size: 14px;
+}
+
+.output {
+    background: #EEF5F5;
+    border-left: 4px solid var(--teal);
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 5px;
+    min-height: 45px;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.event-box {
+    background: #FFF3D9;
+    border: 2px dashed var(--amber);
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    margin: 15px 0;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.filters {
+    margin: 15px 0;
+}
+
+.food-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.food-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    background: #FFFEFB;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.food-card h3 {
+    color: var(--navy);
+    margin: 0 0 7px;
+}
+
+.food-card p {
+    margin: 5px 0;
+}
+
+.food-card .price {
+    color: var(--teal);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.food-card .category {
+    color: #697586;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+.cart-items {
+    border: 1px solid var(--border);
+    padding: 15px;
+    border-radius: 8px;
+    background: #FFFEFB;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.cart-row:last-child {
+    border-bottom: none;
+}
+
+.cart-item-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-item-details small {
+    color: #697586;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.quantity-controls button {
+    padding: 5px 10px;
+    margin: 2px;
+}
+
+.quantity-controls .remove-button {
+    background: #A33B3B;
+}
+
+.bill {
+    background: #EEF5F5;
+    padding: 17px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.bill h3 {
+    color: var(--navy);
+}
+
+footer {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .section {
+        padding: 17px;
+    }
+
+    nav {
+        gap: 3px;
+    }
+
+    nav a {
+        padding: 7px 9px;
+        font-size: 13px;
+    }
+
+    .cart-row {
+        align-items: flex-start;
+    }
+
+}

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Interactive Canteen</h1>
+    <p>Explore JavaScript through real interactions</p>
+</header>
+
+<nav>
+    <a href="#variables">Variables</a>
+    <a href="#functions">Functions</a>
+    <a href="#events">Events</a>
+    <a href="#popups">Popup Boxes</a>
+    <a href="#canteen">Canteen</a>
+</nav>
+
+<main>
+
+    <!-- 1. VARIABLES AND SCOPE -->
+    <section id="variables" class="section">
+        <h2>1. Variables and Scope</h2>
+        <p>Demonstration of global, function and block scope.</p>
+
+        <button type="button" id="variableButton">Show Variables</button>
+
+        <div id="variableOutput" class="output">
+            Click the button to see the result.
+        </div>
+    </section>
+
+
+    <!-- 2. JAVASCRIPT FUNCTIONS -->
+    <section id="functions" class="section">
+        <h2>2. JavaScript Functions</h2>
+        <p>Explore different ways of declaring and calling functions.</p>
+
+        <button type="button" id="functionButton">
+            Run Function Examples
+        </button>
+
+        <div id="functionOutput" class="output">
+            Function results will appear here.
+        </div>
+    </section>
+
+
+    <!-- 3. JAVASCRIPT EVENTS -->
+    <section id="events" class="section">
+        <h2>3. JavaScript Events</h2>
+
+        <h3>Mouse Events</h3>
+
+        <div class="event-box" id="mouseBox">
+            Move your mouse over this box, click or double-click it.
+        </div>
+
+        <div id="mouseOutput" class="output">
+            Mouse event results will appear here.
+        </div>
+
+
+        <h3>Keyboard Events</h3>
+
+        <label for="keyboardInput">Type something:</label>
+
+        <input
+            type="text"
+            id="keyboardInput"
+            placeholder="Type something here"
+        >
+
+        <div id="keyboardOutput" class="output">
+            Keyboard event results will appear here.
+        </div>
+
+
+        <h3>Form Events</h3>
+
+        <form id="demoForm">
+
+            <label for="demoName">Enter your name:</label>
+
+            <input
+                type="text"
+                id="demoName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <button type="submit">Submit Form</button>
+
+        </form>
+
+        <div id="formOutput" class="output">
+            Form event results will appear here.
+        </div>
+
+
+        <!-- EVENT TRIGGERING METHODS -->
+        <h3>Event Triggering Methods</h3>
+
+        <p>
+            These buttons demonstrate click(), addEventListener(),
+            removeEventListener(), dispatchEvent() and CustomEvent().
+        </p>
+
+        <button type="button" id="actualAddButton">
+            Trigger Click Event
+        </button>
+
+        <button type="button" id="autoAddButton">
+            Trigger Click Automatically
+        </button>
+
+        <button type="button" id="listenerButton">
+            Add Event Listener
+        </button>
+
+        <button type="button" id="listenerTarget">
+            Test Event Listener
+        </button>
+
+        <button type="button" id="removeListenerButton">
+            Remove Event Listener
+        </button>
+
+        <button type="button" id="dispatchButton">
+            Dispatch Event
+        </button>
+
+        <button type="button" id="customEventButton">
+            Trigger Custom Event
+        </button>
+
+        <div id="triggerOutput" class="output">
+            Event triggering results will appear here.
+        </div>
+
+    </section>
+
+
+    <!-- 4. POPUP BOXES -->
+    <section id="popups" class="section">
+
+        <h2>4. JavaScript Popup Boxes</h2>
+
+        <p>Click each button to see the different popup boxes.</p>
+
+        <button type="button" id="alertButton">
+            Show Alert
+        </button>
+
+        <button type="button" id="confirmButton">
+            Show Confirm
+        </button>
+
+        <button type="button" id="promptButton">
+            Show Prompt
+        </button>
+
+        <div id="popupOutput" class="output">
+            Popup results will appear here.
+        </div>
+
+    </section>
+
+
+    <!-- 5. CANTEEN FOOD ORDERING -->
+    <section id="canteen" class="section">
+
+        <h2>5. Andhra Traditional Food Ordering</h2>
+
+        <p>
+            Select your favourite Andhra foods, snacks, sweets,
+            pickles and podis and add them to your cart.
+        </p>
+
+        <div class="filters">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search food items"
+            >
+
+            <select id="categoryFilter">
+
+                <option value="all">All Categories</option>
+                <option value="meals">Meals</option>
+                <option value="snacks">Snacks</option>
+                <option value="sweets">Sweets</option>
+                <option value="pickles">Pickles & Podis</option>
+                <option value="drinks">Drinks</option>
+
+            </select>
+
+        </div>
+
+
+        <div id="foodMenu" class="food-menu"></div>
+
+
+        <h3>Your Shopping Cart</h3>
+
+        <div id="cartItems" class="cart-items">
+            Your cart is empty.
+        </div>
+
+
+        <div class="bill">
+
+            <p>
+                Subtotal: ₹<span id="subtotal">0.00</span>
+            </p>
+
+            <p>
+                Discount: ₹<span id="discount">0.00</span>
+            </p>
+
+            <p>
+                GST: ₹<span id="gst">0.00</span>
+            </p>
+
+            <h3>
+                Total: ₹<span id="total">0.00</span>
+            </h3>
+
+        </div>
+
+
+        <button type="button" id="checkoutButton">
+            Proceed to Checkout
+        </button>
+
+        <button type="button" id="clearCartButton" class="secondary">
+            Clear Cart
+        </button>
+
+        <div id="orderOutput" class="output">
+            Order details will appear here.
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>JavaScript Practical Demonstration</p>
+</footer>
+
+</body>
+</html>
