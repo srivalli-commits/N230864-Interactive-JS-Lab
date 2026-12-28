@@ -148,6 +148,15 @@ select {
 
 .filters {
     margin: 15px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filters input,
+.filters select {
+    flex: 1;
+    min-width: 180px;
 }
 
 .food-menu {
@@ -163,11 +172,22 @@ select {
     padding: 16px;
     background: #FFFEFB;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
 }
 
 .food-card:hover {
     transform: translateY(-3px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.food-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: block;
+    background: #EEF5F5;
 }
 
 .food-card h3 {
@@ -257,7 +277,6 @@ footer {
 }
 
 @media (max-width: 600px) {
-
     header h1 {
         font-size: 25px;
     }
@@ -278,5 +297,18 @@ footer {
     .cart-row {
         align-items: flex-start;
     }
-
+}
+#particles-js{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+    background-colour:#101B3D;
+    pointer-events:none;
+}
+boby>*:not(#particles-js){
+    position:relative;
+    z-index:1;
 }
