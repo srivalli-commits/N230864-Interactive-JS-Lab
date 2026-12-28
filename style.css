@@ -305,7 +305,7 @@ footer {
     top:0;
     left:0;
     z-index:-1;
-    background-colour:#101B3D;
+    background-color :#101B3D;
     pointer-events:none;
 }
 boby>*:not(#particles-js){
